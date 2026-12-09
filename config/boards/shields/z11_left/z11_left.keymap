@@ -9,21 +9,21 @@
 
         default_layer {
             bindings = <
-                &kp DEL &kp ESC &kp N1 &kp N2 &kp N3 &kp N4 &kp N5 &kp N6
-                &kp PG_UP &kp TAB &kp Q &kp W &kp E &kp R &kp T
-                &kp PG_DN &kp CAPS &kp A &kp S &kp D &kp F &kp G
-                &mo 1 &kp LSHFT &kp Z &kp X &kp C &kp V &kp B
-                &kp LCTRL &kp LGUI &kp LALT &kp SPACE
+                &kp N6 &kp N5 &kp N4 &kp N3 &kp N2 &kp N1 &kp ESC &kp DEL
+                &kp T &kp R &kp E &kp W &kp Q &kp TAB &kp PG_UP
+                &kp G &kp F &kp D &kp S &kp A &kp CAPS &kp PG_DN
+                &kp B &kp V &kp C &kp X &kp Z &kp LSHFT &mo 1
+                &kp SPACE &kp LALT &kp LGUI &kp LCTRL
             >;
         };
 
         fn_layer {
             bindings = <
-                &trans &kp GRAVE &kp F1 &kp F2 &kp F3 &kp F4 &kp F5 &kp F6
-                &kp HOME &trans &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &out OUT_TOG &bootloader
-                &kp END &trans &kp LEFT &kp DOWN &kp UP &kp RIGHT &sys_reset
-                &trans &trans &bt BT_CLR &trans &kp C_VOL_DN &kp C_VOL_UP &kp C_MUTE
-                &trans &trans &trans &kp BSPC
+                &kp F6 &kp F5 &kp F4 &kp F3 &kp F2 &kp F1 &kp GRAVE &trans
+                &bootloader &out OUT_TOG &bt BT_SEL 2 &bt BT_SEL 1 &bt BT_SEL 0 &trans &kp HOME
+                &sys_reset &kp RIGHT &kp UP &kp DOWN &kp LEFT &trans &kp END
+                &kp C_MUTE &kp C_VOL_UP &kp C_VOL_DN &trans &bt BT_CLR &trans &trans
+                &kp BSPC &trans &trans &trans
             >;
         };
     };
